@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="2d53b8d2-15e1-480c-a905-59fcf5faeec1" src="https://github.com/user-attachments/assets/835d67e7-e9f7-4306-98fd-d2cb55196e2e" />
+<img width="256" height="256" alt="2d53b8d2-15e1-480c-a905-59fcf5faeec1" src="https://github.com/user-attachments/assets/835d67e7-e9f7-4306-98fd-d2cb55196e2e" />
 <img width="1296" height="850" alt="Screenshot 2026-12-30 at 10 41 13 AM" src="https://github.com/user-attachments/assets/fcb80fc9-b9d2-4417-889e-2bc2ad0cf9df" />
 # Pale In Comparison
 
