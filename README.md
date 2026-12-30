@@ -1,6 +1,7 @@
 <img width="256" height="256" alt="2d53b8d2-15e1-480c-a905-59fcf5faeec1" src="https://github.com/user-attachments/assets/835d67e7-e9f7-4306-98fd-d2cb55196e2e" />
 <img width="1296" height="850" alt="Screenshot 2026-12-30 at 10 41 13 AM" src="https://github.com/user-attachments/assets/fcb80fc9-b9d2-4417-889e-2bc2ad0cf9df" />
-# Pale In Comparison
+
+## Pale In Comparison
 
 I vibe-coded a small a macOS menu bar app that combines the mechanism of this blue light filter I have (it's just called Blue Light Filter) with the locking feature of Cold Turkey Blocker. Essentially it locks a filter over your screen for however long you want. Why? I noticed the blue light filter made my computer less stimulating and enticing when it was on, and it dampened the experience of watching tv and play video games. This app essentially makes your mac a lower-stim device. Try it out! It's tiny, the settings are fun, and the controls are simple.
 
