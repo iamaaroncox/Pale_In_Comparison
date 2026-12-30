@@ -25,11 +25,14 @@ The filter can completely obscure the screen. I was having so much fun with that
 
 ## Design notes
 
-The pane floats above even popup messages, so having an "are you sure? Confirm / cancel" pop up was not clean, because it was under the filter. So I put it in the menu bar drop down and it looks really nice. I tried giving more features to the lock, like alarm-clock-style scheduled locks and such, but the controls turned ugly and annoying, and that stuff isn't necessary. I kept it simple—no flowery UI stuff, just some toggles and sliders. My favorite choice of setting makes it look like your computer is filled with sand. Again, you can't lock it this way. That would be nice though ("sorry boss, can't work, my computer is filled with sand for three days.")
+The pane floats above even popup messages, so having an "are you sure? Confirm / cancel" pop up was not clean, because it was under the filter. So I put it in the menu bar drop down and it looks really nice. I stole the pop up message from Cold Turkey. It really makes it clear what you're about to do.
 
 <img width="328" height="308" alt="Screenshot 2026-12-30 at 10 53 23 AM" src="https://github.com/user-attachments/assets/dcea2e65-8291-4c8d-b74f-5deb839564f6" />
 
+I tried giving more features to the lock, like alarm-clock-style scheduled locks and such, but the controls turned ugly and annoying, and that stuff isn't necessary. I kept it simple—no flowery UI stuff, just some toggles and sliders. My favorite choice of setting makes it look like your computer is filled with sand. Again, you can't lock it this way. That would be nice though ("sorry boss, can't work, my computer is filled with sand for three days.")
+
 <img width="1440" height="900" alt="Screenshot 2026-12-30 at 10 44 30 AM" src="https://github.com/user-attachments/assets/015481f8-ec48-4cb7-b3df-1fdafc4ffe3d" />
+
 
 
 ## Install
