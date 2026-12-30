@@ -1,4 +1,5 @@
 <img width="256" height="256" alt="2d53b8d2-15e1-480c-a905-59fcf5faeec1" src="https://github.com/user-attachments/assets/835d67e7-e9f7-4306-98fd-d2cb55196e2e" />
+
 <img width="1296" height="850" alt="Screenshot 2026-12-30 at 10 41 13 AM" src="https://github.com/user-attachments/assets/fcb80fc9-b9d2-4417-889e-2bc2ad0cf9df" />
 
 ## Pale In Comparison
@@ -25,6 +26,9 @@ The filter can completely obscure the screen. I was having so much fun with that
 ## Design notes
 
 The pane floats above even popup messages, so having an "are you sure? Confirm / cancel" pop up was not clean, because it was under the filter. So I put it in the menu bar drop down and it looks really nice. I tried giving more features to the lock, like alarm-clock-style scheduled locks and such, but the controls turned ugly and annoying, and that stuff isn't necessary. I kept it simple—no flowery UI stuff, just some toggles and sliders. My favorite choice of setting makes it look like your computer is filled with sand. Again, you can't lock it this way. That would be nice though ("sorry boss, can't work, my computer is filled with sand for three days.")
+
+<img width="328" height="308" alt="Screenshot 2026-12-30 at 10 53 23 AM" src="https://github.com/user-attachments/assets/dcea2e65-8291-4c8d-b74f-5deb839564f6" />
+
 <img width="1440" height="900" alt="Screenshot 2026-12-30 at 10 44 30 AM" src="https://github.com/user-attachments/assets/015481f8-ec48-4cb7-b3df-1fdafc4ffe3d" />
 
 
